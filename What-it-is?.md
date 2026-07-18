@@ -23,7 +23,7 @@ Py3REPL is python real event state loop, featuring latest python (3.14)!
 - No ads, no paywalls, no data collection 
 - User-privacy focused, no server-side compiling 
 
-### Special thanks to ...
+# Special thanks to ...
 
 - PyScript team ([@pyscript](https://github.com/Pyscript)) - for giving python in HTML
 - GitHub ([@github](https://github.com/github)) - for giving free website 
