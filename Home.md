@@ -6,14 +6,12 @@ This is repository of my homepage, and it also includes Python REPL & IDE
 
 ### How to use ...
 - [Py3IDE](https://ericwasepic127.github.io/ide.html)
-  - What it is?
-  - Changelog
-  - Using pip packages on Py3IDE
-  - Uploading & Downloading code you made
+  - [What it is?](https://github.com/Ericwasepic127/ericwasepic127.github.io/wiki/What-it-is%3F#Py3IDE)
+  - [Using pip packages on Py3IDE](https://github.com/Ericwasepic127/ericwasepic127.github.io/wiki/Using-pip-packages#Py3IDE)
+  - [Uploading & Downloading code you made](https://github.com/Ericwasepic127/ericwasepic127.github.io/wiki/Upload-and-download-code-in-Py3IDE)
 - [Py3REPL](https://ericwasepic127.github.io/hello.html)
-  - What it is?
-  - Changelog
-  - Using pip packages on Py3REPL
-  - Using features of Py3REPL
+  - [What it is?](https://github.com/Ericwasepic127/ericwasepic127.github.io/wiki/What-it-is%3F#Py3REPL)
+  - [Using pip packages on Py3REPL](https://github.com/Ericwasepic127/ericwasepic127.github.io/wiki/Using-pip-packages#Py3REPL)
+  - [Using features of Py3REPL](https://github.com/Ericwasepic127/ericwasepic127.github.io/wiki/Using-features-in-Py3REPL)
 
 ###### P.S. Images come soon
