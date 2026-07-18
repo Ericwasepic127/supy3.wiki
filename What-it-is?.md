@@ -1,12 +1,27 @@
-### What is Py3IDE?
+# Py3IDE 
+### What it is?
 
 Py3IDE is python integrated development environment, featuring latest python (3.14)!
 
-### What's in Py3IDE?
+### What's in it?
 - Pip package installer and lister
 - Upload code from storage, download code to storage
 - User-privacy focused, no server-side compiling 
 - PyScript based
+- No ads, no paywalls, no data collection
+
+# Py3REPL
+### What it is?
+
+Py3REPL is python real event state loop, featuring latest python (3.14)!
+
+### What's in it?
+- Fetcher for fetch your code and execute
+- Pip package installable
+- Magic commands support 
+- Persistent storage, on locally
+- No ads, no paywalls, no data collection 
+- User-privacy focused, no server-side compiling 
 
 ### Special thanks to ...
 
