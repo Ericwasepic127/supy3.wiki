@@ -14,4 +14,3 @@ This is repository of my homepage, and it also includes Python REPL & IDE
   - [Using pip packages on Py3REPL](https://github.com/Ericwasepic127/ericwasepic127.github.io/wiki/Using-pip-packages#Py3REPL)
   - [Using features of Py3REPL](https://github.com/Ericwasepic127/ericwasepic127.github.io/wiki/Using-features-in-Py3REPL)
 - [Using offline](https://github.com/Ericwasepic127/ericwasepic127.github.io/wiki/Using-Py3REPL-or-Py3IDE-without-internet)
-###### P.S. Images come soon
