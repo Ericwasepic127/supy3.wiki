@@ -1,6 +1,6 @@
 ## There are 2 ways 
 
-... to run Py3 without network 
+... to run SUPY3 without network 
 
 ### 1st way: by PWA (Progressive Web Application) - Fast & simple
 1. Go to [REPL](https://ericwasepic127.github.io/hello.html) or [IDE](https://ericwasepic127.github.io/ide.html)
@@ -12,6 +12,7 @@
 
 ### 2nd way: by Offline package - Most robust option 
 1. Go to [releases page](https://github.com/Ericwasepic127/ericwasepic127.github.io/releases/) and select latest one
+![Screenshot 1: Releases page](https://github.com/user-attachments/assets/f9af94e9-119d-46d2-8a09-4c51307679bf)
 2. Click at offline.zip
     - if you can't find it, there's Assets button. Click on it to see offline.zip
 3. Press at offline.zip to download the zip
@@ -21,4 +22,4 @@
 6. On your server app, select host folder to folder that has offline.zip you extracted (like `C:\Users\Erkhemee\py3-offline\`).
 7. Press open to browser button in your server app (if it's there)
 
-**DONE!***
+***DONE!***
