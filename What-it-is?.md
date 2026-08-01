@@ -3,6 +3,8 @@
 
 Py3IDE is python integrated development environment, featuring latest python (3.14)!
 
+![Screenshot 2: IDE startup](https://ericwasepic127.github.io/wiki_files/supy3ide_greet.jpg)
+
 ### What's in it?
 - Pip package installer and lister
 - Upload code from storage, download code to storage
