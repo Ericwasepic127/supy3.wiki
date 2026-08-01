@@ -7,7 +7,7 @@ In Py3IDE, you can install & list pip packages.
 * Results appear at terminal
 ### Installing pip packages
 
-1. Click `Install pip package` button
+1. Click `Install pip package` button (Click Toolbox -> Pip package management -> Install pip package button)
 2. Enter your package names to prompt
   - If it's multiple package to install, separate by space (as like `numpy pandas`) to prompt
 3. Look at Output/Terminal section to see installation results
@@ -16,7 +16,9 @@ In Py3IDE, you can install & list pip packages.
 
 ### Listing pip packages
 
-1. Click `List all installed pip packages` button
+1. Click `List all installed pip packages` button (Click Toolbox -> Pip package management -> List all installed pip packages
+***
+ button)
 2. Look at Output/Terminal section to see pip packages
 
 ***DONE!***
@@ -30,6 +32,7 @@ In Py3REPL, you can install pip packages in 2 way
 1. It will ask for `Do you wanna install pip packages (Y/n)?`. Enter Y.
 2. Type your package name(s)
   - If it's multiple package to install, separate by space (as like `numpy pandas`) to prompt
+3. Type 'Y' if you want to save this pip package installation list
 
 ***DONE!***
 
