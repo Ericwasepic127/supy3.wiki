@@ -3,7 +3,7 @@
 
 Py3IDE is python integrated development environment, featuring latest python (3.14)!
 
-![Screenshot 2: IDE startup](https://ericwasepic127.github.io/wiki_files/supy3ide_greet.jpg)
+![Screenshot 1: IDE startup](https://ericwasepic127.github.io/wiki_files/supy3ide_greet.jpg)
 
 ### What's in it?
 - Pip package installer and lister
@@ -16,6 +16,8 @@ Py3IDE is python integrated development environment, featuring latest python (3.
 ### What it is?
 
 Py3REPL is python real event state loop, featuring latest python (3.14)!
+
+![Screenshot 2: REPL terminal open](https://ericwasepic127.github.io/wiki_files/supy3ide_term.jpg)
 
 ### What's in it?
 - Fetcher for fetch your code and execute
