@@ -16,9 +16,7 @@ In Py3IDE, you can install & list pip packages.
 
 ### Listing pip packages
 
-1. Click `List all installed pip packages` button (Click Toolbox -> Pip package management -> List all installed pip packages
-***
- button)
+1. Click `List all installed pip packages` button (Click Toolbox -> Pip package management -> List all installed pip packages button)
 2. Look at Output/Terminal section to see pip packages
 
 ***DONE!***
