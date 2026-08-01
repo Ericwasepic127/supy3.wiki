@@ -17,7 +17,7 @@ Py3IDE is python integrated development environment, featuring latest python (3.
 
 Py3REPL is python real event state loop, featuring latest python (3.14)!
 
-![Screenshot 2: REPL terminal open](https://ericwasepic127.github.io/wiki_files/supy3ide_term.jpg)
+![Screenshot 2: REPL terminal open](https://ericwasepic127.github.io/wiki_files/supy3repl_term.jpg)
 
 ### What's in it?
 - Fetcher for fetch your code and execute
@@ -31,4 +31,6 @@ Py3REPL is python real event state loop, featuring latest python (3.14)!
 
 - PyScript team ([@pyscript](https://github.com/Pyscript)) - for giving python in HTML
 - GitHub ([@github](https://github.com/github)) - for giving free website 
+- Ajax.ORG ([@ajaxorg](https://github.com/ajaxorg)) - for giving Ace editor 
+- Tobi007-del ([@tobi007-del](https://github.com/tobi007-del)) - for giving prompts
 - and me! ([@ericwasepic127](https://github.com/ericwasepic127))
