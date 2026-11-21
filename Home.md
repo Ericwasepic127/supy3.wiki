@@ -1,6 +1,6 @@
-## Welcome to the ericwasepic127.github.io wiki!
+## Welcome to the supy3 wiki!
 
-This is repository of my homepage, and it also includes Python REPL & IDE
+This is repository of my Python REPL & IDE
 
 ## Open my website at [here!](https://ericwasepic127.github.io/)
 
